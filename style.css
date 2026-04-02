@@ -1,0 +1,122 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+
+  /* Background image */
+  background: url("images/image1.jpg") no-repeat center center/cover;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Login box */
+.container {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 25px;
+  border-radius: 12px;
+  width: 300px;
+  text-align: center;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+}
+
+/* Inputs */
+input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+/* Buttons */
+button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 8px;
+  background: #1e3c72;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #2a5298;
+}
+
+/* ================= DASHBOARD STYLES ================= */
+
+body.dashboard {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: url("images/image\ 4.jpg") no-repeat center center/cover;
+}
+
+.dashboard-container {
+  max-width: 500px;
+  margin: auto;
+  padding: 20px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+}
+
+.logout-btn {
+  background: red;
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  color: white;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 20px;
+  margin-top: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+/* Override inputs for dashboard */
+.dashboard input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+/* Override buttons for dashboard */
+.dashboard button {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  background: #1e3c72;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.dashboard ul {
+  padding: 0;
+}
+
+.dashboard li {
+  list-style: none;
+  background: #f4f4f4;
+  margin-top: 10px;
+  padding: 12px;
+  border-radius: 8px;
+}
+.pharmacy-title { color: rgb(15, 2, 46);text-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+  font-size: 2.0em;
+  margin-bottom: 10px;
+}

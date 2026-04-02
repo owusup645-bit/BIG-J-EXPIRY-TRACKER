@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+
+  <!-- FIXED: use relative path, not C:\ -->
+  <link rel="apple-touch-icon" href="images/image 2.jpg">
+
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+  <script>
+    (function(){
+      emailjs.init("fTDoNvdHaW54bT7Ds");
+    })();
+  </script>
+</head>
+
+<body class="dashboard">
+
+<div class="dashboard-container">
+
+  <!-- Header -->
+  <div class="header">
+    <h1 class="pharmacy-title">💊 BIG-J PHARMACY</h1>
+    <button class="logout-btn" onclick="logout()">Logout</button>
+  </div>
+
+  <!-- Form -->
+  <div class="card">
+    <h2>Add Medicine</h2>
+
+    <label>Medicine Name</label>
+    <input type="text" id="name" placeholder="Medicine Name">
+
+    <label for="expiry">Expiry Date</label>
+    <input type="date" id="expiry" placeholder="Expiry Date" title="Expiry Date">
+
+    <button onclick="saveProduct()">Save</button>
+  </div>
+
+  <!-- Product List -->
+  <div class="card">
+    <h2>Products</h2>
+    <ul id="list"></ul>
+  </div>
+
+</div>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
